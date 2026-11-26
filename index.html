@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PEAK English School — Школа англійської мови</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@500;600;700;800&family=Open+Sans:ital,wght@0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header__inner">
+            <a class="logo" href="#">
+                <img src="img/logo.png" alt="PEAK English School" width="60" height="56">
+            </a>
+
+            <input class="nav-toggle" type="checkbox" id="nav-toggle">
+
+            <label class="burger" for="nav-toggle" aria-label="Відкрити меню">
+                <span></span>
+            </label>
+
+            <nav class="nav">
+                <ul class="menu">
+                    <li><a class="nav__link" href="#about">Про нас</a></li>
+                    <li><a class="nav__link" href="#courses">Курси</a></li>
+                    <li><a class="nav__link" href="#pricing">Тарифи</a></li>
+                    <li><a class="nav__link" href="#prices">Ціни</a></li>
+                    <li><a class="nav__link" href="#teachers">Викладачі</a></li>
+                    <li><a class="nav__link" href="#reviews">Відгуки</a></li>
+                    <li><a class="nav__link" href="#faq">FAQ</a></li>
+                </ul>
+                <a href="#contact" class="btn btn--primary header__cta header__cta--mobile">Записатися</a>
+            </nav>
+
+            <a href="#contact" class="btn btn--primary header__cta header__cta--desktop">Записатися</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero__inner">
+                <div class="hero__text">
+                    <span class="hero__badge">Набір відкрито</span>
+                    <h1 class="hero__title">Досягни<br><span class="text-purple">вершини</span><br>разом з <span class="accent-underline">PEAK</span></h1>
+                    <p class="hero__description">Школа англійської мови для всіх — від дітей до дорослих. Живі уроки, досвідчені викладачі та реальний результат вже після першого місяця.</p>
+                    <div class="hero__actions">
+                        <a href="#courses" class="btn btn--primary hero__btn">Обрати курс</a>
+                        <a href="#contact" class="btn btn--ghost hero__btn">Безкоштовний урок</a>
+                    </div>
+                </div>
+                <div class="hero__visual">
+                    <div class="hero__photo">
+                        <img src="img/Students.jpg" alt="Учні школи PEAK на занятті" width="726" height="532">
+                    </div>
+                    <div class="hero__label">
+                        <p class="hero__label-title">Топ школа</p>
+                        <p class="hero__label-years">2024–2025</p>
+                    </div>
+                    <div class="hero__offer">
+                        <p class="hero__offer-caption">Перший урок</p>
+                        <p class="hero__offer-value">Безкоштовно</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="partners">
+            <div class="container">
+                <p class="partners__title">Ми співпрацюємо:</p>
+                <div class="partners__list">
+                    <span class="partner-item">NATIONAL GEOGRAPHIC</span>
+                    <span class="partner-item">EXPRESS PUBLISHING</span>
+                    <span class="partner-item">CAMBRIDGE</span>
+                    <span class="partner-item">OXFORD</span>
+                    <span class="partner-item">Macmillan</span>
+                    <span class="partner-item partner-item--blue">Edio</span>
+                </div>
+            </div>
+        </div>
+
+        <section class="stats">
+            <div class="container">
+                <h2 class="stats__title"><span class="accent-underline">PEAK</span> у цифрах</h2>
+                <p class="stats__subtitle">Школа, якій довіряють сотні учнів по всій Україні</p>
+                <div class="stats__grid">
+                    <div class="stats__card stats__card--purple">
+                        <span class="stats__number">500+</span>
+                        <span class="stats__label">активних учнів</span>
+                    </div>
+                    <div class="stats__card stats__card--green">
+                        <span class="stats__number">40+</span>
+                        <span class="stats__label">досвідчених викладачів</span>
+                    </div>
+                    <div class="stats__card stats__card--iris">
+                        <span class="stats__number">3+</span>
+                        <span class="stats__label">роки на ринку</span>
+                    </div>
+                    <div class="stats__card stats__card--dark">
+                        <span class="stats__number">4.9★</span>
+                        <span class="stats__label">середній рейтинг</span>
+                    </div>
+                    <div class="stats__card stats__card--light">
+                        <span class="stats__number">95%</span>
+                        <span class="stats__label">учнів досягають мети</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about__header">
+                    <h2 class="about__title">Ми робимо<br><span class="text-iris">навчання</span><br>живим</h2>
+                    <span class="about__tag">Чому PEAK?</span>
+                </div>
+                <div class="about__body">
+                    <div class="about__image">
+                        <img src="img/Mountains.jpg" alt="Краєвид гір як символ досягнення вершин" width="407" height="600" loading="lazy" decoding="async">
+                    </div>
+                    <div class="about__cards">
+                        <div class="about__card about__card--dark">
+                            <h3 class="about__card-title">Живі уроки з носіями та сертифікованими викладачами</h3>
+                            <p class="about__card-text">Всі наші вчителі мають вищу філологічну освіту, міжнародну сертифікацію (CELTA, IELTS) та мінімум 3 роки практики. Урок — не монолог, а жива розмова.</p>
+                        </div>
+                        <div class="about__card about__card--grey">
+                            <h3 class="about__card-title">Гнучкий розклад під твоє життя</h3>
+                            <p class="about__card-text">Заняття вранці, ввечері чи на вихідних — ти сам обираєш зручний час. Онлайн або у нашому класі в центрі міста. Жодних прив'язок до груп.</p>
+                        </div>
+                        <div class="about__card about__card--purple">
+                            <h3 class="about__card-title">Результат, а не кількість годин</h3>
+                            <p class="about__card-text">Перший безкоштовний урок + тест рівня. Після цього — персональний план: що, як і скільки вчити саме тобі. Прогрес відстежується після кожного заняття.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="courses" class="courses">
+            <div class="container">
+                <p class="eyebrow">Наші курси</p>
+                <h2 class="courses__title">Знайди свій шлях<br>до <span class="text-purple">вершини</span></h2>
+                <div class="courses__grid">
+                    <article class="course course--kids">
+                        <div>
+                            <div class="course__top">
+                                <span class="course__tag course__tag--kids">для дітей</span>
+                                <span class="course__meta">7–17 років</span>
+                            </div>
+                            <h3 class="course__title">Kids &amp; Teens</h3>
+                            <p class="course__text">Ігровий підхід, анімація, інтерактивні матеріали. Дитина говорить вже на першому місяці.</p>
+                            <ul class="course__list">
+                                <li>Підготовка до ЗНО / НМТ</li>
+                                <li>Ігровий формат</li>
+                                <li>Відеозв'язок або клас</li>
+                                <li>Вікові програми A0–B2</li>
+                            </ul>
+                        </div>
+                        <div class="course__footer">
+                            <span class="course__price">від 450 ₴ / 55 хв</span>
+                            <a href="#contact" class="btn btn--accent course__btn">Обрати курс</a>
+                        </div>
+                    </article>
+                    <article class="course course--general">
+                        <div>
+                            <div class="course__top">
+                                <span class="course__tag course__tag--popular">найпопулярніший</span>
+                                <span class="course__meta">18+ років | A1–C1</span>
+                            </div>
+                            <h3 class="course__title">General English</h3>
+                            <p class="course__text">Розмовна англійська, граматика, письмо — комплексно та без нудних вправ.</p>
+                            <ul class="course__list">
+                                <li>Рівні A1–C1</li>
+                                <li>Індивідуально / Дуо / Група</li>
+                                <li>Гнучкий розклад</li>
+                                <li>Пробний урок безкоштовно</li>
+                            </ul>
+                        </div>
+                        <div class="course__footer">
+                            <span class="course__price">від 650 ₴ / 55 хв</span>
+                            <a href="#contact" class="btn btn--primary course__btn">Обрати курс</a>
+                        </div>
+                    </article>
+                    <article class="course course--business">
+                        <div>
+                            <div class="course__top">
+                                <span class="course__tag course__tag--career">кар'єра</span>
+                                <span class="course__meta">18+ років | B1+</span>
+                            </div>
+                            <h3 class="course__title">Business English</h3>
+                            <p class="course__text">Переговори, листування, презентації. Курс для тих, кому англійська потрібна на роботі.</p>
+                            <ul class="course__list">
+                                <li>Бізнес-лексика</li>
+                                <li>Email &amp; presentations</li>
+                                <li>Case studies</li>
+                                <li>Корпоративні групи</li>
+                            </ul>
+                        </div>
+                        <div class="course__footer">
+                            <span class="course__price">від 800 ₴ / 55 хв</span>
+                            <a href="#contact" class="btn btn--iris course__btn">Обрати курс</a>
+                        </div>
+                    </article>
+                    <article class="course course--exam">
+                        <div>
+                            <div class="course__top">
+                                <span class="course__tag course__tag--exam">іспити</span>
+                                <span class="course__meta">15+ років | B1+</span>
+                            </div>
+                            <h3 class="course__title">IELTS / TOEFL Prep</h3>
+                            <p class="course__text">Інтенсивна підготовка до міжнародних іспитів. Повторювані mock tests і розбір помилок.</p>
+                            <ul class="course__list">
+                                <li>Mock tests щотижня</li>
+                                <li>Writing &amp; Speaking feedback</li>
+                                <li>Стратегії складання іспитів</li>
+                                <li>Гарантія прогресу</li>
+                            </ul>
+                        </div>
+                        <div class="course__footer">
+                            <span class="course__price">від 750 ₴ / 55 хв</span>
+                            <a href="#contact" class="btn btn--iris course__btn">Обрати курс</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing" id="pricing">
+            <div class="container">
+                <p class="eyebrow">Абонементи</p>
+                <h2 class="section-title pricing__title">Обери свій <span class="text-purple">тарифний пакет</span></h2>
+
+                <div class="pricing__grid">
+                    <article class="plan">
+                        <h3 class="plan__name">Старт</h3>
+                        <p class="plan__price">2 400 <span>₴ / міс</span></p>
+                        <ul class="plan__list">
+                            <li>8 занять у міні-групі (до 5 учнів)</li>
+                            <li>Доступ до інтерактивної платформи</li>
+                            <li>Вхідний тест рівня та план навчання</li>
+                        </ul>
+                        <a class="btn btn--ghost plan__btn" href="#contact">Обрати «Старт»</a>
+                    </article>
+
+                    <article class="plan plan--featured">
+                        <span class="plan__badge">Найпопулярніший</span>
+                        <h3 class="plan__name">Оптимальний</h3>
+                        <p class="plan__price">4 800 <span>₴ / міс</span></p>
+                        <ul class="plan__list">
+                            <li>8 індивідуальних занять по 55 хв</li>
+                            <li>Персональна програма під твої цілі</li>
+                            <li>Розмовний клуб щосуботи безкоштовно</li>
+                            <li>Щотижневий звіт прогресу та фідбек</li>
+                        </ul>
+                        <a class="btn btn--accent plan__btn" href="#contact">Обрати «Оптимальний»</a>
+                    </article>
+
+                    <article class="plan">
+                        <h3 class="plan__name">Інтенсив Pro</h3>
+                        <p class="plan__price">7 200 <span>₴ / міс</span></p>
+                        <ul class="plan__list">
+                            <li>12 індивідуальних занять із носієм / C2</li>
+                            <li>Підготовка до IELTS, TOEFL або інтерв'ю</li>
+                            <li>Детальний розбір Writing &amp; Speaking</li>
+                            <li>Гнучке перенесення занять 24/7</li>
+                        </ul>
+                        <a class="btn btn--ghost plan__btn" href="#contact">Обрати «Інтенсив Pro»</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="prices" class="prices">
+            <div class="container">
+                <p class="eyebrow">Порівняння програм</p>
+                <h2 class="section-title">Вартість і формат <span class="text-purple">навчання</span></h2>
+
+                <div class="table-wrap">
+                    <table class="price-table">
+                        <caption>Ціни на курси PEAK English School, актуальні на 2026 рік</caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Курс</th>
+                                <th scope="col">Вік</th>
+                                <th scope="col">Рівні</th>
+                                <th scope="col">Тривалість</th>
+                                <th scope="col">Вартість</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Kids &amp; Teens</th>
+                                <td>7–17 років</td>
+                                <td>A0–B2</td>
+                                <td>55 хв</td>
+                                <td>від 450 ₴</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">General English</th>
+                                <td>18+ років</td>
+                                <td>A1–C1</td>
+                                <td>55 хв</td>
+                                <td>від 650 ₴</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Business English</th>
+                                <td>18+ років</td>
+                                <td>B1+</td>
+                                <td>55 хв</td>
+                                <td>від 800 ₴</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">IELTS / TOEFL Prep</th>
+                                <td>15+ років</td>
+                                <td>B1+</td>
+                                <td>55 хв</td>
+                                <td>від 750 ₴</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Пробний урок + тест рівня</th>
+                                <td>Будь-який</td>
+                                <td>Усі рівні</td>
+                                <td>45 хв</td>
+                                <td>Безкоштовно</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="promo">
+            <div class="container promo__inner">
+                <h2 class="promo__title">Записуйтесь на зручний час</h2>
+                <p class="promo__text">Пн–Пт: 9:00–21:00 | Сб–Нд: 10:00–18:00.</p>
+                <p class="promo__text">Перший урок — безкоштовно.</p>
+                <a class="btn btn--primary" href="#contact">Записатися на урок</a>
+            </div>
+        </section>
+
+        <section id="teachers" class="teachers">
+            <div class="container">
+                <p class="eyebrow">Команда</p>
+                <h2 class="section-title">Наші <span class="text-green">викладачі</span></h2>
+                <div class="cards-grid">
+                    <article class="card teacher">
+                        <div>
+                            <div class="teacher__photo">
+                                <img src="img/Olena.jpg" alt="Олена Савченко — викладач General English та IELTS" width="128" height="228" loading="lazy" decoding="async">
+                            </div>
+                            <h3 class="teacher__name">Олена Савченко</h3>
+                            <p class="teacher__role text-purple">General English, IELTS</p>
+                            <p class="teacher__quote">"Кожен учень — унікальний. Мої заняття — це завжди про тебе, не про програму."</p>
+                        </div>
+                        <div class="teacher__info">
+                            <p>5 років викладання</p>
+                            <p>CELTA, C2</p>
+                        </div>
+                    </article>
+                    <article class="card teacher">
+                        <div>
+                            <div class="teacher__photo">
+                                <img src="img/Andriy.jpg" alt="Андрій Коваль — викладач Business English" width="128" height="228" loading="lazy" decoding="async">
+                            </div>
+                            <h3 class="teacher__name">Андрій Коваль</h3>
+                            <p class="teacher__role text-green">Business English</p>
+                            <p class="teacher__quote">"Ділова англійська — це не нудно. Ми розбираємо реальні кейси з Forbes та BBC."</p>
+                        </div>
+                        <div class="teacher__info">
+                            <p>8 років викладання</p>
+                            <p>DELTA, IELTS 8.5</p>
+                        </div>
+                    </article>
+                    <article class="card teacher">
+                        <div>
+                            <div class="teacher__photo">
+                                <img src="img/Maryna.jpg" alt="Марина Лисенко — викладач Kids & Teens" width="128" height="228" loading="lazy" decoding="async">
+                            </div>
+                            <h3 class="teacher__name">Марина Лисенко</h3>
+                            <p class="teacher__role text-green">Kids &amp; Teens</p>
+                            <p class="teacher__quote">"З дітьми навчання — це гра. І прогрес приходить саме тоді, коли весело."</p>
+                        </div>
+                        <div class="teacher__info">
+                            <p>4 роки викладання</p>
+                            <p>TKT Cambridge, C1</p>
+                        </div>
+                    </article>
+                    <article class="card teacher">
+                        <div>
+                            <div class="teacher__photo">
+                                <img src="img/Dmytro.jpg" alt="Дмитро Петренко — викладач IELTS / TOEFL Prep" width="128" height="228" loading="lazy" decoding="async">
+                            </div>
+                            <h3 class="teacher__name">Дмитро Петренко</h3>
+                            <p class="teacher__role">IELTS / TOEFL Prep</p>
+                            <p class="teacher__quote">"Я сам здав IELTS на 9.0. Знаю кожну пастку і вчу, як їх уникати."</p>
+                        </div>
+                        <div class="teacher__info">
+                            <p>5 років викладання</p>
+                            <p>IELTS 9.0, CELTA</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-video">
+            <video class="hero-video__media"
+                   src="video/school-lesson.mp4"
+                   poster="img/video-poster.jpg"
+                   autoplay muted loop playsinline
+                   aria-hidden="true"></video>
+
+            <div class="container hero-video__inner">
+                <h2 class="hero-video__title">Атмосфера, у яку хочеться повертатись</h2>
+                <a class="btn btn--primary" href="#contact">Записатися на урок</a>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <p class="eyebrow">Відгуки</p>
+                <h2 class="section-title">Що кажуть наші <span class="text-green">учні</span></h2>
+                <div class="cards-grid">
+                    <article class="card review">
+                        <div class="review__top">
+                            <div class="review__avatar review__avatar--green">А</div>
+                            <div class="review__author">
+                                <h3 class="review__name">Анна</h3>
+                                <p class="review__course">General English</p>
+                            </div>
+                            <div class="review__stars" aria-label="Оцінка 5 з 5">★★★★★</div>
+                        </div>
+                        <p class="review__text">"Дуже комфортно займатися з Мариною! Мені подобається, що вона не просто йде чітко за програмою, а завжди прислухається до моїх побажань і підлаштовує заняття під мої потреби."</p>
+                    </article>
+                    <article class="card review">
+                        <div class="review__top">
+                            <div class="review__avatar review__avatar--iris">В</div>
+                            <div class="review__author">
+                                <h3 class="review__name">Варвара</h3>
+                                <p class="review__course">General English</p>
+                            </div>
+                            <div class="review__stars" aria-label="Оцінка 5 з 5">★★★★★</div>
+                        </div>
+                        <p class="review__text">"Займалась з Оленою кілька місяців — уроки завжди були цікаві, інтерактивні й добре продумані. Вона підбирала теми під мої інтереси, дуже органічно вплітала нову лексику в контекст."</p>
+                    </article>
+                    <article class="card review">
+                        <div class="review__top">
+                            <div class="review__avatar review__avatar--dark">М</div>
+                            <div class="review__author">
+                                <h3 class="review__name">Максим</h3>
+                                <p class="review__course">Business English</p>
+                            </div>
+                            <div class="review__stars" aria-label="Оцінка 5 з 5">★★★★★</div>
+                        </div>
+                        <p class="review__text">"Брав Business English у Андрія. Тепер вільно веду переговори з іноземними партнерами. Дякую за практичний підхід — жодної зайвої теорії, лише те, що реально потрібно в роботі."</p>
+                    </article>
+                    <article class="card review">
+                        <div class="review__top">
+                            <div class="review__avatar review__avatar--purple">Н</div>
+                            <div class="review__author">
+                                <h3 class="review__name">Назар</h3>
+                                <p class="review__course">IELTS Prep</p>
+                            </div>
+                            <div class="review__stars" aria-label="Оцінка 5 з 5">★★★★★</div>
+                        </div>
+                        <p class="review__text">"Готуємось з Оленою до IELTS. Лише за пару тижнів вже відчув величезну різницю в підході. Заняття пролітають легко та невимушено. Усе дуже чітко, по суті та з гумором. Дуже радий!"</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq">
+            <div class="container faq__inner">
+                <div class="faq__info">
+                    <p class="faq__eyebrow">FAQ</p>
+                    <h2 class="faq__title">Часті<br>запитання</h2>
+                    <p class="faq__text">Не знайшли відповіді? Напишіть нам — відповімо протягом 1 години.</p>
+                    <a href="#contact" class="btn btn--primary faq__link">Написати нам &rarr;</a>
+                </div>
+                <div class="faq__list">
+                    <details class="faq__item">
+                        <summary class="faq__question"><span>Чи можна вчитися онлайн так само ефективно, як офлайн?</span><span class="faq__icon" aria-hidden="true">+</span></summary>
+                        <div class="faq__answer">Так, наші онлайн-заняття побудовані на інтерактивній платформі з використанням цифрових дошок і відеозв'язку.</div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question"><span>Скільки коштує пробний урок?</span><span class="faq__icon" aria-hidden="true">+</span></summary>
+                        <div class="faq__answer">Перший пробний урок та тестування вашого рівня абсолютно безкоштовні.</div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question"><span>Для якого віку підходять курси PEAK?</span><span class="faq__icon" aria-hidden="true">+</span></summary>
+                        <div class="faq__answer">У нас є програми для дітей від 7 років, підлітків, а також для дорослих без обмежень у віці.</div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question"><span>Скільки триває один урок?</span><span class="faq__icon" aria-hidden="true">+</span></summary>
+                        <div class="faq__answer">Стандартний урок триває 55 хвилин. Цього часу достатньо для інтенсивної практики.</div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question"><span>Чи можна перенести або скасувати заняття?</span><span class="faq__icon" aria-hidden="true">+</span></summary>
+                        <div class="faq__answer">Так, ви можете перенести індивідуальне заняття, попередивши викладача мінімум за 4 години.</div>
+                    </details>
+                    <details class="faq__item">
+                        <summary class="faq__question"><span>Які формати навчання доступні?</span><span class="faq__icon" aria-hidden="true">+</span></summary>
+                        <div class="faq__answer">Індивідуальні заняття, парні (Дуо) та міні-групи (до 4-5 людей), онлайн чи офлайн.</div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container contact__inner">
+                <div class="contact__info">
+                    <p class="eyebrow">Записатися</p>
+                    <h2 class="contact__title">Готовий<br><span class="text-purple">почати?</span></h2>
+                    <p class="contact__text">Залиш заявку — ми зв'яжемося протягом 1 години та підберемо ідеальний курс і викладача під твої цілі.</p>
+                    <ul class="contact__list">
+                        <li><i class="fa-solid fa-phone contact__icon" aria-hidden="true"></i> +38 (066) 123-45-67</li>
+                        <li><i class="fa-solid fa-envelope contact__icon" aria-hidden="true"></i> hello@peakenglish.ua</li>
+                        <li><i class="fa-solid fa-location-dot contact__icon" aria-hidden="true"></i> Київ, вул. Хрещатик 12, оф. 5</li>
+                        <li><i class="fa-solid fa-clock contact__icon" aria-hidden="true"></i> Пн–Пт: 9:00–21:00 | Сб–Нд: 10:00–18:00</li>
+                    </ul>
+                </div>
+                <div class="contact__form-box">
+                    <h3 class="form__title">Безкоштовний пробний урок</h3>
+
+                    <form class="form" action="https://formspree.io/f/xbgobqdo" method="POST">
+                        <input type="hidden" name="_subject" value="Нова заявка на пробний урок — PEAK English School">
+
+                        <input class="form__honeypot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+                        <fieldset class="form__group">
+                            <legend class="form__legend">Ваші контакти</legend>
+
+                            <div class="form__field">
+                                <label class="form__label" for="student-name">Ім'я</label>
+                                <input class="form__input" type="text" id="student-name" name="name"
+                                       placeholder="Олександр" minlength="2" maxlength="60" required>
+                            </div>
+
+                            <div class="form__field">
+                                <label class="form__label" for="student-phone">Телефон</label>
+                                <input class="form__input" type="tel" id="student-phone" name="phone"
+                                       placeholder="+380971234567"
+                                       pattern="\+?[0-9]{10,13}"
+                                       title="Введіть номер у форматі +380971234567"
+                                       required>
+                            </div>
+
+                            <div class="form__field">
+                                <label class="form__label" for="student-email">Електронна пошта</label>
+                                <input class="form__input" type="email" id="student-email" name="email"
+                                       placeholder="name@example.com" required>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="form__group">
+                            <legend class="form__legend">Деталі навчання</legend>
+
+                            <div class="form__field">
+                                <label class="form__label" for="student-course">Курс</label>
+                                <select class="form__input form__select" id="student-course" name="course" required>
+                                    <option value="" selected disabled>Оберіть курс</option>
+                                    <option value="Kids & Teens">Kids &amp; Teens</option>
+                                    <option value="General English">General English</option>
+                                    <option value="Business English">Business English</option>
+                                    <option value="IELTS / TOEFL Prep">IELTS / TOEFL Prep</option>
+                                </select>
+                            </div>
+
+                            <div class="form__field">
+                                <label class="form__label" for="lesson-date">Бажана дата пробного уроку</label>
+                                <input class="form__input" type="date" id="lesson-date" name="preferred_date">
+                            </div>
+
+                            <div class="form__field">
+                                <label class="form__label" for="student-note">Коментар або поточний рівень</label>
+                                <textarea class="form__input form__textarea" id="student-note" name="comment"
+                                          rows="3" maxlength="500"
+                                          placeholder="Наприклад: рівень B1, зручно займатися після 18:00"></textarea>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="form__group">
+                            <legend class="form__legend">Як з вами зв'язатися</legend>
+
+                            <div class="form__radios">
+                                <div class="form__choice">
+                                    <input class="form__radio" type="radio" id="contact-call" name="contact_method" value="Подзвонити" checked>
+                                    <label class="form__choice-label" for="contact-call">Подзвонити</label>
+                                </div>
+                                <div class="form__choice">
+                                    <input class="form__radio" type="radio" id="contact-chat" name="contact_method" value="Написати в Telegram">
+                                    <label class="form__choice-label" for="contact-chat">Написати в Telegram</label>
+                                </div>
+                            </div>
+                        </fieldset>
+
+                        <div class="form__choice form__choice--agree">
+                            <input class="form__checkbox" type="checkbox" id="agree" name="agree" value="Так" required>
+                            <label class="form__choice-label" for="agree">Погоджуюсь на обробку персональних даних</label>
+                        </div>
+
+                        <button class="btn btn--primary form__btn" type="submit">Записатися на пробний урок &rarr;</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__grid">
+            <div class="footer__col">
+                <div class="footer__logo">
+                    <img src="img/logo.png" alt="PEAK English School" width="60" height="56">
+                </div>
+                <p class="footer__about">Школа англійської мови для всіх вікових груп. Досягни своєї вершини разом з нами.</p>
+                <div class="footer__socials">
+                   <a href="#contact" class="footer__social" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                   <a href="#contact" class="footer__social" aria-label="Telegram"><i class="fa-brands fa-telegram" aria-hidden="true"></i></a>
+                   <a href="#contact" class="footer__social" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+                   <a href="#contact" class="footer__social" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                </div>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Курси</h4>
+                <ul class="footer__list">
+                    <li><a href="#courses">Kids &amp; Teens</a></li>
+                    <li><a href="#courses">General English</a></li>
+                    <li><a href="#courses">Business English</a></li>
+                    <li><a href="#courses">IELTS / TOEFL Prep</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Школа</h4>
+                <ul class="footer__list">
+                    <li><a href="#about">Про нас</a></li>
+                    <li><a href="#teachers">Викладачі</a></li>
+                    <li><a href="#reviews">Відгуки</a></li>
+                    <li><a href="#pricing">Тарифи</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4 class="footer__heading">Підтримка</h4>
+                <ul class="footer__list">
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                    <li><a href="#prices">Порівняння цін</a></li>
+                    <li><a href="#contact">Пробний урок</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer__copyright">© 2026 PEAK English School. Всі права захищені.</p>
+    </footer>
+
+</body>
+</html>
