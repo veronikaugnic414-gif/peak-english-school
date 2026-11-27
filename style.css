@@ -1289,7 +1289,7 @@ button {
 .contact__inner {
     display: grid;
     grid-template-columns: 1fr 1.2fr;
-    align-items: center;
+    align-items: start;
     gap: 4rem;
 }
 
