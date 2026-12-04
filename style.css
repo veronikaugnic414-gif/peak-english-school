@@ -1,5 +1,5 @@
 /* =========================================================
-   Одне джерело правди для всього інтерфейсу PEAK
+   PEAK English School — Оновлений style.css
    ========================================================= */
 :root {
     /* Кольори бренду */
@@ -125,7 +125,7 @@ button {
 }
 
 /* =========================================================
-   Модуль 07: Власна анімація появи першого екрана (@keyframes)
+   Модуль 07: Власна анімація появи (@keyframes)
    ========================================================= */
 @keyframes fade-up {
     from {
@@ -135,6 +135,24 @@ button {
     to {
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+@keyframes float-badge {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+@keyframes pulse-soft {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(113, 97, 240, 0.35);
+    }
+    50% {
+        box-shadow: 0 0 0 8px rgba(113, 97, 240, 0);
     }
 }
 
@@ -155,19 +173,18 @@ button {
     line-height: 1;
     text-align: center;
     cursor: pointer;
-    /* Явний перелік властивостей у звичайному стані (150–250 мс) */
     transition: background-color 0.2s ease, color 0.2s ease,
                 border-color 0.2s ease, transform 0.2s ease,
                 box-shadow 0.2s ease;
 }
 
-/* Варіанти кнопок — лише кольори */
 .btn--primary {
     background-color: var(--peak-purple);
     color: #ffffff;
 }
 
-.btn--primary:hover {
+.btn--primary:hover,
+.btn--primary:active {
     background-color: var(--peak-purple-hover);
 }
 
@@ -176,7 +193,8 @@ button {
     color: var(--peak-dark);
 }
 
-.btn--accent:hover {
+.btn--accent:hover,
+.btn--accent:active {
     background-color: var(--peak-green-hover);
 }
 
@@ -186,7 +204,8 @@ button {
     color: var(--peak-purple);
 }
 
-.btn--ghost:hover {
+.btn--ghost:hover,
+.btn--ghost:active {
     background-color: var(--peak-bg-soft);
     border-color: var(--peak-purple-hover);
     color: var(--peak-purple-hover);
@@ -197,11 +216,11 @@ button {
     color: #ffffff;
 }
 
-.btn--iris:hover {
+.btn--iris:hover,
+.btn--iris:active {
     background-color: var(--peak-iris-hover);
 }
 
-/* Чотири стани клікабельного елемента */
 .btn:hover {
     transform: translateY(-2px);
 }
@@ -213,7 +232,7 @@ button {
 }
 
 .btn:active {
-    transform: translateY(0);
+    transform: translateY(-1px) scale(0.98);
 }
 
 .btn:disabled {
@@ -222,12 +241,12 @@ button {
     transform: none;
 }
 
-/* Зворотна сумісність із допоміжними класами */
 .btn-purple {
     background-color: var(--peak-purple);
     color: #ffffff;
 }
-.btn-purple:hover {
+.btn-purple:hover,
+.btn-purple:active {
     background-color: var(--peak-purple-hover);
 }
 
@@ -253,7 +272,7 @@ button {
    UI-компонент: Картка (.card)
    ========================================================= */
 .card {
-    display: flex;
+    display: grid;
     flex-direction: column;
     padding: var(--sp-4);
     background-color: var(--peak-surface);
@@ -263,7 +282,9 @@ button {
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-.card:hover {
+.card:hover,
+.card:active,
+.card:focus-within {
     transform: translateY(-4px);
     box-shadow: var(--shadow);
     border-color: var(--peak-purple);
@@ -305,7 +326,8 @@ button {
     transition: transform 0.2s ease;
 }
 
-.logo:hover img {
+.logo:hover img,
+.logo:active img {
     transform: scale(1.04);
 }
 
@@ -323,6 +345,9 @@ button {
 
 .burger {
     display: none;
+    transition: background-color 0.2s ease, color 0.2s ease,
+                border-color 0.2s ease, transform 0.2s ease,
+                box-shadow 0.2s ease;
 }
 
 .nav {
@@ -359,11 +384,13 @@ button {
     transition: transform 0.2s ease;
 }
 
-.nav__link:hover {
+.nav__link:hover,
+.nav__link:active {
     color: var(--peak-purple);
 }
 
-.nav__link:hover::after {
+.nav__link:hover::after,
+.nav__link:active::after {
     transform: scaleX(1);
 }
 
@@ -458,7 +485,8 @@ button {
     transition: transform 0.3s ease;
 }
 
-.hero__photo:hover img {
+.hero__photo:hover img,
+.hero__photo:active img {
     transform: scale(1.04);
 }
 
@@ -540,6 +568,12 @@ button {
 .partner-item {
     font-size: 1.125rem;
     font-weight: 700;
+    transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.partner-item:hover,
+.partner-item:active {
+    transform: translateY(-2px);
 }
 
 .partner-item--blue {
@@ -573,6 +607,13 @@ button {
     flex: none;
     padding: var(--sp-3);
     border-radius: var(--r-md);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.stats__card:hover,
+.stats__card:active {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
 }
 
 .stats__number {
@@ -609,10 +650,10 @@ button {
 .stats__card--light .stats__label { color: var(--peak-text); }
 
 /* =========================================================
-   Секція «Про нас»
+   Секція «Про нас» — ВИПРАВЛЕНІ ПРОПОРЦІЇ ТА РОЗМІР ФОТО
    ========================================================= */
 .about {
-    padding: 4rem 0 5rem;
+    padding: 4.5rem 0 5rem;
     background-color: var(--peak-dark);
     color: #ffffff;
 }
@@ -621,60 +662,74 @@ button {
     display: flex;
     justify-content: space-between;
     align-items: flex-end;
-    margin-bottom: var(--sp-5);
+    margin-bottom: var(--sp-4);
 }
 
 .about__title {
     font-family: var(--font-heading);
-    font-size: 2rem;
-    line-height: 1.25;
+    font-size: 2.25rem;
+    line-height: 1.2;
     font-weight: 800;
 }
 
 .about__tag {
     font-family: var(--font-accent);
-    font-size: 1.25rem;
-    line-height: 2rem;
-    font-weight: 500;
+    font-size: 1.125rem;
+    line-height: 1.5;
+    font-weight: 600;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
     color: var(--peak-green);
 }
 
 .about__body {
     display: grid;
-    grid-template-columns: 1fr 1.3fr;
+    grid-template-columns: 0.82fr 1.18fr;
     align-items: stretch;
-    gap: var(--sp-5);
+    gap: var(--sp-4);
 }
 
 .about__image {
+    width: 100%;
     height: 100%;
-    min-height: 24rem;
+    max-height: 28rem;
     border-radius: var(--r-md);
     overflow: hidden;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
 }
 
 .about__image img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.3s ease;
+    object-position: center 35%;
+    transition: transform 0.35s ease;
 }
 
-.about__image:hover img {
+.about__image:hover img,
+.about__image:active img {
     transform: scale(1.04);
 }
 
 .about__cards {
     display: flex;
     flex-direction: column;
-    gap: var(--sp-3);
+    justify-content: space-between;
+    gap: var(--sp-2);
 }
 
 .about__card {
-    padding: var(--sp-4);
-    border: 1px solid rgba(255, 255, 255, 0.06);
+    padding: var(--sp-3);
+    border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: var(--r-md);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.about__card:hover,
+.about__card:active {
+    transform: translateY(-3px);
+    border-color: rgba(189, 211, 89, 0.5);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
 }
 
 .about__card--dark { background-color: #1F1840; }
@@ -683,16 +738,16 @@ button {
 
 .about__card-title {
     font-family: var(--font-heading);
-    font-size: 1.125rem;
-    line-height: 1.75rem;
+    font-size: 1.0625rem;
+    line-height: 1.4;
     font-weight: 700;
 }
 
 .about__card-text {
-    margin-top: var(--sp-1);
-    font-size: 1rem;
-    line-height: 1.6;
-    color: rgba(255, 255, 255, 0.65);
+    margin-top: 6px;
+    font-size: 0.9375rem;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.72);
 }
 
 /* =========================================================
@@ -726,7 +781,9 @@ button {
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.course:hover {
+.course:hover,
+.course:active,
+.course:focus-within {
     transform: translateY(-4px);
     box-shadow: var(--shadow);
 }
@@ -867,7 +924,6 @@ button {
     display: flex;
     flex-wrap: wrap;
     gap: var(--sp-3);
-    align-items: stretch;
 }
 
 .plan {
@@ -884,9 +940,11 @@ button {
                 transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.plan:hover {
+.plan:hover,
+.plan:active,
+.plan:focus-within {
     background-color: var(--peak-bg-soft);
-    border-color: var(--peak-purple);
+    border-color: var(--peak-green);
     transform: translateY(-4px);
     box-shadow: var(--shadow);
 }
@@ -946,14 +1004,15 @@ button {
     width: 100%;
 }
 
-/* Виділений популярний пакет із комбінованим transform */
 .plan--featured {
     border-color: var(--peak-purple);
     border-width: 2px;
     box-shadow: var(--shadow);
 }
 
-.plan--featured:hover {
+.plan--featured:hover,
+.plan--featured:active,
+.plan--featured:focus-within {
     transform: translateY(-6px) scale(1.02);
 }
 
@@ -1045,14 +1104,20 @@ button {
 
 .price-table tbody tr {
     border-bottom: 1px solid #F0EBF5;
+    transition: background-color 0.2s ease;
 }
 
 .price-table tbody tr:nth-child(even) {
     background-color: #FFF7F3;
 }
 
+.price-table tbody tr:hover,
+.price-table tbody tr:active {
+    background-color: var(--peak-bg-soft);
+}
+
 /* =========================================================
-   Секції «Викладачі» (з масштабом фото) та «Відгуки»
+   Секції «Викладачі» та «Відгуки»
    ========================================================= */
 .teachers {
     padding: var(--sp-5) 0;
@@ -1076,7 +1141,8 @@ button {
     transition: transform 0.3s ease;
 }
 
-.teacher:hover .teacher__photo img {
+.teacher:hover .teacher__photo img,
+.teacher:active .teacher__photo img {
     transform: scale(1.06);
 }
 
@@ -1179,7 +1245,7 @@ button {
 }
 
 /* =========================================================
-   Секція FAQ (інтерактивний <details> із поворотом іконки)
+   Секція FAQ
    ========================================================= */
 .faq {
     padding: 5rem 0;
@@ -1228,7 +1294,7 @@ button {
     border: 1px solid rgba(255, 255, 255, 0.07);
     border-radius: var(--r-sm);
     overflow: hidden;
-    transition: border-color 0.2s ease;
+    transition: border-color 0.2s ease, transform 0.2s ease;
 }
 
 .faq__item[open] {
@@ -1255,8 +1321,9 @@ button {
     display: none;
 }
 
-.faq__question:hover {
-    background-color: rgba(255, 255, 255, 0.04);
+.faq__question:hover,
+.faq__question:active {
+    background-color: rgba(255, 255, 255, 0.06);
 }
 
 .faq__icon {
@@ -1516,7 +1583,8 @@ button {
     transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
-.footer__social:hover {
+.footer__social:hover,
+.footer__social:active {
     background-color: var(--peak-purple);
     color: #ffffff;
     transform: translateY(-2px);
@@ -1545,7 +1613,8 @@ button {
     transition: color 0.15s ease;
 }
 
-.footer__list a:hover {
+.footer__list a:hover,
+.footer__list a:active {
     color: #ffffff;
 }
 
@@ -1638,7 +1707,24 @@ button {
 }
 
 /* =========================================================
-   Адаптивність (Модуль 03 + Модуль 06)
+   Scroll-driven анімація появи блоків при скролі
+   ========================================================= */
+@supports (animation-timeline: view()) {
+    .stats__card,
+    .about__card,
+    .course,
+    .plan,
+    .teacher,
+    .review,
+    .faq__item {
+        animation: fade-up linear both;
+        animation-timeline: view();
+        animation-range: entry 0% cover 25%;
+    }
+}
+
+/* =========================================================
+   Адаптивність
    ========================================================= */
 @media (max-width: 1200px) {
     .container {
@@ -1674,6 +1760,10 @@ button {
         margin-left: auto;
         cursor: pointer;
         z-index: 60;
+    }
+
+    .burger:active {
+        transform: scale(0.9);
     }
 
     .nav-toggle:focus-visible + .burger {
@@ -1720,9 +1810,12 @@ button {
         padding-bottom: var(--sp-2);
         background: var(--peak-surface);
         box-shadow: 0 16px 30px rgba(26, 18, 53, 0.12);
+        opacity: 0;
         visibility: hidden;
-        transform: translateY(-130%);
-        transition: transform 0.3s ease, visibility 0.3s ease;
+        transform: translateY(-16px);
+        transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                    opacity 0.25s ease,
+                    visibility 0.35s ease;
     }
 
     .menu {
@@ -1731,11 +1824,25 @@ button {
         padding: var(--sp-2) var(--sp-2) 0;
     }
 
+    .menu li,
+    .header__cta--mobile {
+        opacity: 0;
+        transform: translateX(-14px);
+        transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
     .menu a {
         display: block;
         padding: 14px 0;
         font-size: 16px;
         border-bottom: 1px solid rgba(26, 18, 53, 0.06);
+        transition: color 0.15s ease, padding-left 0.2s ease, background-color 0.15s ease;
+    }
+
+    .menu a:active {
+        color: var(--peak-purple);
+        padding-left: var(--sp-1);
+        background-color: var(--peak-bg-soft);
     }
 
     .nav__link::after {
@@ -1743,9 +1850,24 @@ button {
     }
 
     .nav-toggle:checked ~ .nav {
+        opacity: 1;
         visibility: visible;
         transform: translateY(0);
     }
+
+    .nav-toggle:checked ~ .nav .menu li,
+    .nav-toggle:checked ~ .nav .header__cta--mobile {
+        opacity: 1;
+        transform: translateX(0);
+    }
+
+    .nav-toggle:checked ~ .nav .menu li:nth-child(1) { transition-delay: 0.06s; }
+    .nav-toggle:checked ~ .nav .menu li:nth-child(2) { transition-delay: 0.11s; }
+    .nav-toggle:checked ~ .nav .menu li:nth-child(3) { transition-delay: 0.16s; }
+    .nav-toggle:checked ~ .nav .menu li:nth-child(4) { transition-delay: 0.21s; }
+    .nav-toggle:checked ~ .nav .menu li:nth-child(5) { transition-delay: 0.26s; }
+    .nav-toggle:checked ~ .nav .menu li:nth-child(6) { transition-delay: 0.31s; }
+    .nav-toggle:checked ~ .nav .header__cta--mobile  { transition-delay: 0.36s; }
 
     .nav-toggle:checked ~ .burger span         { background-color: transparent; }
     .nav-toggle:checked ~ .burger span::before { transform: translateY(9px) rotate(45deg); }
@@ -1768,6 +1890,14 @@ button {
         height: 22rem;
     }
 
+    .hero__label {
+        animation: float-badge 3.5s ease-in-out infinite;
+    }
+
+    .hero__offer {
+        animation: float-badge 3.5s ease-in-out 1.75s infinite;
+    }
+
     .stats__grid {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -1783,15 +1913,14 @@ button {
     .faq__inner,
     .contact__inner {
         grid-template-columns: 1fr;
-        gap: var(--sp-4);
+        gap: var(--sp-3);
     }
 
     .about__image {
-        min-height: 18rem;
-        max-height: 22rem;
+        height: 16rem;
+        max-height: 16rem;
     }
 
-    /* На вузькому екрані тарифи у стовпчик, виділений — перший */
     .plan {
         flex: 1 1 100%;
     }
@@ -1881,6 +2010,10 @@ button {
         margin-top: var(--sp-3);
     }
 
+    .hero__actions .btn--primary {
+        animation: pulse-soft 2.5s infinite;
+    }
+
     .hero__btn,
     .course__btn,
     .faq__link {
@@ -1906,6 +2039,11 @@ button {
         bottom: var(--sp-1);
         left: var(--sp-1);
         padding: var(--sp-1) 12px;
+    }
+
+    .about__image {
+        height: 13.5rem;
+        max-height: 13.5rem;
     }
 
     .course,
